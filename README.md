@@ -4,7 +4,7 @@
 
 現行学習指導要領の**教育漢字 1,026字**を相手にする、最悪ケース型（敵対的）の漢字推理ブラウザゲームです。
 
-👉 **プレイはこちら（GitHub Pages）**: https://yosshxi-i.github.io/kanji-guess/
+👉 **プレイはこちら（GitHub Pages）**: https://yosshxi-i.github.io/Kanji-guess/
 
 ---
 
