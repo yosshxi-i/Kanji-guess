@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+/* ============================================================
+   小学校・黒板風デザイン (Chalkboard & Kanji Drill Palette)
+   ============================================================ */
+:root {
+  --bg-page: #f2eee2;
+  --bg-surface: #fdfcf7;
+  --bg-subtle: #f5f1e4;
+  --bg-history: #f7f4e8;
+  --bg-header: #1c4736;
+  --bg-header-chip: rgba(255, 255, 255, 0.11);
+  --bg-header-chip-hover: rgba(255, 255, 255, 0.2);
+
+  --border-main: #d8d1bc;
+  --border-subtle: #e7e1cf;
+  --border-header: #a8713e;
+
+  --text-main: #242925;
+  --text-muted: #5d645d;
+  --text-faint: #8e948c;
+  --text-header: #f9faf6;
+  --text-header-muted: #c9ddd2;
+
+  --primary: #1f5c43;
+  --primary-hover: #174734;
+  --primary-soft: #e3f0e9;
+  --primary-soft-border: #8ab8a1;
+  --primary-soft-text: #154632;
+  --primary-fg: #ffffff;
+
+  --accent-gold: #f5d77f;
+  --accent-cta-bg: #c64532;
+  --accent-cta-hover: #a73726;
+  --accent-cta-fg: #ffffff;
+
+  --yes-bg: #e4f3ea;
+  --yes-border: #9bd0b0;
+  --yes-text: #145b38;
+
+  --no-bg: #fbe9e7;
+  --no-border: #ebada5;
+  --no-text: #a52d20;
+
+  --miss-bg: #fef4dd;
+  --miss-border: #e9c97b;
+  --miss-text: #8c5a09;
+
+  --font-body: "Hiragino Maru Gothic ProN", "BIZ UDPGothic", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
+  --font-display: "Hiragino Maru Gothic ProN", "BIZ UDPGothic", "Yu Gothic UI", system-ui, sans-serif;
+  --font-kanji: "UD Digi Kyokasho N-B", "UD デジタル 教科書体 N-B", "Klee One", "Yu Mincho", "Hiragino Mincho ProN", serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    font-family: var(--font-body);
+  }
+}
+
+.app-shell {
+  background-image: radial-gradient(rgba(28, 71, 54, 0.045) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+/* 黒板ヘッダー＋木製チョーク受け風ボーダー */
+.themed-header {
+  background-color: var(--bg-header);
+  background-image: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.06), transparent 55%);
+  border-bottom: 5px solid var(--border-header);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.08);
+}
+
+/* 国語ノートの十字リーダー入り漢字枠 */
+.kanji-specimen-box {
+  position: relative;
+  font-family: var(--font-kanji);
+  background-color: var(--bg-surface);
+  border: 1.5px solid var(--border-main);
+}
+
+.kanji-specimen-box::before,
+.kanji-specimen-box::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+
+.kanji-specimen-box::before {
+  left: 50%;
+  top: 4px;
+  bottom: 4px;
+  border-left: 1px dashed rgba(31, 92, 67, 0.28);
+}
+
+.kanji-specimen-box::after {
+  top: 50%;
+  left: 4px;
+  right: 4px;
+  border-top: 1px dashed rgba(31, 92, 67, 0.28);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-kanji {
+  font-family: var(--font-kanji);
+}
